@@ -22,7 +22,7 @@ ProfiPrompt is an open-source, local-first PySide6 desktop workstation and offli
 7. **Local Clipboard Safety (`INV-COPY-07`)**: Clipboard copying features (Title, Prompt, Result, Full Document) operate directly through native OS memory with sanitization and zero external logging.
 8. **Deterministic Multi-Format Rendering (`INV-PRINT-08`)**: High-fidelity document generation for TXT and PDF formats through Qt's vector print engine with robust parent directory creation.
 9. **Read-Only Companion Isolation (`INV-PWA-09`)**: The Web/PWA companion (`web_companion/`) is strictly read-only, ensuring browser sessions cannot accidentally alter or corrupt the master desktop database.
-10. **Open Source Governance & 48h SLA (`INV-SLA-10`)**: MIT License, canonical attribution (`NOTICE`), multilingual parity (DE, EN, ES, ZH, JA, RU), and binding 48h response / 5-day triage security SLA.
+10. **Open Source Governance & 48h SLA (`INV-SLA-10`)**: MIT License, canonical attribution (`NOTICE`), multilingual parity (DE, EN, ES, ZH, JA, RU), and targeted 48h response / 5-day triage security SLA.
 
 ### Version Freeze & Release Governance
 
@@ -38,7 +38,7 @@ ProfiPrompt is an open-source, local-first PySide6 desktop workstation and offli
   - Automated test suite: `pytest` (100% green required)
   - Whitespace hygiene: `git diff --check`
   - Version freeze verification: `git diff -G"version = "` (0 version changes)
-- **Security Vulnerabilities**: Please do not report security vulnerabilities publicly. Follow our [SECURITY.md](SECURITY.md) guidelines for responsible disclosure (48h response SLA) via `security@file-bricks.org`, `support@lukasgeiger.com`, `security@open-bricks.org`, or `lukas@open-bricks.org`.
+- **Security Vulnerabilities**: Please do not report security vulnerabilities publicly. Follow our [SECURITY.md](SECURITY.md) guidelines for responsible disclosure (48h response SLA) via `kontakt@lukas-geiger-ai.de`.
 
 ### Statutory Notice (§ 521 BGB)
 
@@ -64,7 +64,7 @@ ProfiPrompt ist eine quelloffene, lokale Desktop-Anwendung (PySide6 / Qt6) mit m
 7. **Lokale Zwischenablagen-Sicherheit (`INV-COPY-07`)**: Kopierfunktionen (Titel, Prompt, Ergebnis, Gesamtdokument) nutzen den nativen OS-Arbeitsspeicher mit Bereinigung und ohne Protokollierung.
 8. **Deterministischer Mehrformat-Export (`INV-PRINT-08`)**: Hochwertige Dokumentenerzeugung für TXT und PDF über die Vektor-Druckengine von Qt mit robuster Verzeichniserstellung.
 9. **Schreibgeschützte PWA-Isolation (`INV-PWA-09`)**: Der Web/PWA-Begleiter (`web_companion/`) ist strikt lesend ausgelegt, sodass Browsersitzungen die Desktop-Stammdatenbank nicht verändern können.
-10. **Open-Source-Governance & 48h-SLA (`INV-SLA-10`)**: MIT-Lizenz, kanonische Attribution (`NOTICE`), mehrsprachige Parität (DE, EN, ES, ZH, JA, RU) und verbindliche 48h-Erstantwort / 5-Tage-Triage-SLA.
+10. **Open-Source-Governance & 48h-SLA (`INV-SLA-10`)**: MIT-Lizenz, kanonische Attribution (`NOTICE`), mehrsprachige Parität (DE, EN, ES, ZH, JA, RU) und angestrebte 48h-Erstantwort / 5-Tage-Triage-SLA.
 
 ### Versions-Freeze & Release-Governance
 
@@ -80,7 +80,7 @@ ProfiPrompt ist eine quelloffene, lokale Desktop-Anwendung (PySide6 / Qt6) mit m
   - Testsuite: `pytest` (100% grün erforderlich)
   - Whitespace-Prüfung: `git diff --check`
   - Version-Freeze-Prüfung: `git diff -G"version = "` (0 Versionsänderungen)
-- **Sicherheitsmeldungen**: Sicherheitslücken bitte nicht öffentlich melden, sondern gemäß [SECURITY.md](SECURITY.md) vertraulich einreichen (48h Reaktions-SLA) an `security@file-bricks.org`, `support@lukasgeiger.com`, `security@open-bricks.org` oder `lukas@open-bricks.org`.
+- **Sicherheitsmeldungen**: Sicherheitslücken bitte nicht öffentlich melden, sondern gemäß [SECURITY.md](SECURITY.md) vertraulich einreichen (48h Reaktions-SLA) an `kontakt@lukas-geiger-ai.de`.
 
 ### Gesetzlicher Haftungsausschluss (§ 521 BGB)
 

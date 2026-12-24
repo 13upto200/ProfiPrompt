@@ -8,18 +8,13 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python: 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/)
 [![UI: PySide6 (Qt6)](https://img.shields.io/badge/PySide6-Qt6-green.svg)](https://www.qt.io/)
-[![Pytest: 344 passed](https://img.shields.io/badge/Pytest-344%20passed%20%7C%20100%25-brightgreen.svg)](tests/)
-[![Web Companion: 46 passed](https://img.shields.io/badge/Web%20Companion-46%20passed-brightgreen.svg)](web_companion/)
 [![Platform: Windows | macOS | Linux](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)]()
-[![Privacy: 100% Local-First](https://img.shields.io/badge/privacy-100%25%20Lokal--First%20%7C%20Zero--Egress-success.svg)]()
 [![Security: User-Mode](https://img.shields.io/badge/security-User--Mode%20%7C%20Non--Elevation-informational.svg)](SECURITY.md)
 [![Security SLA: 48h Response](https://img.shields.io/badge/security-48h%20Response%20%7C%205d%20Triage-blue.svg)](SECURITY.md)
 [![Contributing: Guidelines](https://img.shields.io/badge/contributing-guidelines-orange.svg)](CONTRIBUTING.md)
-[![Third-Party Audited](https://img.shields.io/badge/third--party-audited-success.svg)](THIRD_PARTY_LICENSES.md)
 [![Marketing Log Active](https://img.shields.io/badge/marketing-log%20active-blueviolet.svg)](MARKETING-LOG.txt)
 [![Code Style: ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
-[![Verified: 2026-10-11](https://img.shields.io/badge/verified-2026--10--11-blue.svg)](llms.txt)
 [![Ecosystem: file-bricks](https://img.shields.io/badge/%F0%9F%A7%B1%20ecosystem-file--bricks-blue.svg)](https://github.com/file-bricks)
 [![Umbrella: open-bricks](https://img.shields.io/badge/%F0%9F%8F%97%EF%B8%8F%20umbrella-open--bricks-indigo.svg)](https://github.com/open-bricks)
 [![LLM-Ready](https://img.shields.io/badge/LLM--Ready-llms.txt-blue.svg)](llms.txt)
@@ -38,7 +33,7 @@
 
 1. [Übersicht & Wertversprechen](#1-übersicht--wertversprechen)
 2. [Zielgruppen & Auffindbarkeit](#2-zielgruppen--auffindbarkeit)
-3. [Vergleichsmatrix gegenüber Alternativen](#3-vergleichsmatrix-gegenüber-alternativen)
+3. [Eigenschaften im Überblick](#3-eigenschaften-im-überblick)
 4. [Systemarchitektur & Datenfluss](#4-systemarchitektur--datenfluss)
 5. [Funktionen & Leistungsmerkmale](#5-funktionen--leistungsmerkmale)
 6. [Governance & Laufzeit-Invarianten](#6-governance--laufzeit-invarianten)
@@ -90,36 +85,24 @@ ProfiPrompt adressiert 4 zentrale Anwendergruppen und Stakeholder-Personas:
    - *Herausforderung:* Prompt-Sammlungen über Desktop-PCs, Laptops und Mobilgeräte hinweg nutzen ohne kostenpflichtige Cloud-Syncs.
    - *ProfiPrompt-Lösung:* Offenes Exportformat `profiprompt-library-v1.json` kombiniert mit einer offline-fähigen PWA im mobilen Browser.
 
-### Relevante Suchbegriffe & Discoverability-Keywords
-
-- `lokaler prompt manager desktop`
-- `ki prompts verwalten und versionieren`
-- `offline prompt bibliothek python qt`
-- `prompt engineering verwaltung lokal`
-- `prompt versionierung ohne cloud`
-- `datenschutz prompt speicher dsgvo`
-- `prompts exportieren pdf json txt`
-- `pwa prompt begleiter offline`
-- `prompts sortieren kanban board`
-- `open source prompt verwaltung windows`
-
 ---
 
 <a id="sec-03"></a><a id="matrix"></a><a id="comparative-matrix"></a><a id="vergleichsmatrix"></a><a id="matriz-comparativa"></a>
-## 3. Vergleichsmatrix gegenüber Alternativen
+<a id="3-vergleichsmatrix-gegenüber-alternativen"></a>
+## 3. Eigenschaften im Überblick
 
-| Dimension / Leistungsmerkmal | ProfiPrompt (Desktop + PWA) | Reine Notizen / Obsidian / MD | Cloud-Prompt-SaaS (AIPRM etc.) | Generische Snippet-Tools |
-|:---|:---:|:---:|:---:|:---:|
-| **100% Local-First & Zero Egress** | **JA (Geprüft)** | JA (Lokale Dateien) | NEIN (Cloud-Server) | JA (Lokal) |
-| **Native Prompt-Versionsbäume** | **JA (Unbegrenzt)** | NEIN (Manuell / Git) | Eingeschränkt | NEIN (Nur 1 Wert) |
-| **Ergebnis-Erfassung pro Version** | **JA (Integriert)** | NEIN (Manuelle Notiz) | Eingeschränkt | NEIN |
-| **Visuelle Drag-and-Drop Boards** | **JA (Natives Kanban)**| Nur per Plugin | Teilweise | NEIN (Reine Listen) |
-| **Multimodale Clipboard-Engine** | **JA (4 Modi)** | NEIN (Reines Kopieren)| NEIN (Einfach) | Standard-Einfügen |
-| **Multi-Format-Exporte (PDF/TXT/JSON)**| **JA (Integriert)** | Nur per Plugin | Proprietärer Export | NEIN |
-| **Eigenständiger Offline-PWA-Begleiter**| **JA (Enthalten)** | NEIN | NEIN (Online-Zwang) | NEIN |
-| **Atomare Speicherung & manuelle JSON-Sicherungen**| **JA** | Abhängig vom OS | Cloud-Datenbank | Variiert |
-| **Keine Abokosten / 100% Open MIT** | **JA (100% Frei)** | Frei / Sync-Abo | Kostenpflichtig ($10-30/m)| Freemium / Abo |
-| **Offener, portabler Standard (`v1.json`)**| **JA (Offen)** | Nur Markdown | Vendor-Lock-in | Proprietäre DB |
+| Dimension / Leistungsmerkmal | ProfiPrompt (Desktop + PWA) |
+|:---|:---:|
+| **100% Local-First & Zero Egress** | **JA (Geprüft)** |
+| **Native Prompt-Versionsbäume** | **JA (Unbegrenzt)** |
+| **Ergebnis-Erfassung pro Version** | **JA (Integriert)** |
+| **Visuelle Drag-and-Drop Boards** | **JA (Natives Kanban)**|
+| **Multimodale Clipboard-Engine** | **JA (4 Modi)** |
+| **Multi-Format-Exporte (PDF/TXT/JSON)**| **JA (Integriert)** |
+| **Eigenständiger Offline-PWA-Begleiter**| **JA (Enthalten)** |
+| **Atomare Speicherung & manuelle JSON-Sicherungen**| **JA** |
+| **Keine Abokosten / 100% Open MIT** | **JA (100% Frei)** |
+| **Offener, portabler Standard (`v1.json`)**| **JA (Offen)** |
 
 ---
 
@@ -243,7 +226,7 @@ ProfiPrompt garantiert 10 strikte Architektur-Invarianten gemäß [THIRD_PARTY_L
 - **INV-COPY-07:** Sichere lokale Zwischenablage (reiner RAM-Transfer ohne Protokollierung).
 - **INV-PRINT-08:** Deterministisches Vektor-Rendering (Qt-Druckengine).
 - **INV-PWA-09:** Isolierter PWA-Begleiter (rein lesender Sandbox-Betrieb).
-- **INV-SLA-10:** 48h Response / 5d Triage Security-SLA (`security@file-bricks.org`).
+- **INV-SLA-10:** 48h Response / 5d Triage Security-SLA (`kontakt@lukas-geiger-ai.de`).
 
 ---
 
@@ -449,7 +432,7 @@ ProfiPrompt nutzt ausschließlich Abhängigkeiten mit permissiven oder schwach r
 ## 16. Sicherheits- und Datenschutzrichtlinie
 
 - **Keine Telemetrie:** In sämtlichen Versionen existieren keinerlei Telemetrie- oder Tracking-Routinen.
-- **Schwachstellen melden:** Sicherheitsrelevante Hinweise werden gemäß unserem 48h Reaktions-SLA bearbeitet. Siehe [SECURITY.md](SECURITY.md) oder wenden Sie sich an `security@file-bricks.org` und `support@lukasgeiger.com`.
+- **Schwachstellen melden:** Sicherheitsrelevante Hinweise werden gemäß unserem 48h Reaktions-SLA bearbeitet. Siehe [SECURITY.md](SECURITY.md) oder wenden Sie sich an `kontakt@lukas-geiger-ai.de`.
 
 ---
 
@@ -468,4 +451,4 @@ Dieses Projekt ist unter der [MIT-Lizenz](LICENSE) lizenziert. Drittanbieter-Liz
 Diese Software wird als quelloffener Beitrag unentgeltlich zur Verfügung gestellt. Gemäß § 521 BGB (Schenkungs- und Gefälligkeitsrecht) ist die Haftung für Sach- und Rechtsmängel auf Fälle beschränkt, in denen der Urheber einen Mangel arglistig verschwiegen oder vorsätzlich bzw. grob fahrlässig gehandelt hat.
 
 ### 48-Stunden Sicherheits-Reaktions-SLA
-Wir verpflichten uns zu einer ersten Rückmeldung auf verifizierte Sicherheitsmeldungen innerhalb von **48 Stunden** sowie einer vollständigen Ersteinschätzung (Triage) innerhalb von **5 Werktagen** über `security@file-bricks.org` und `support@lukasgeiger.com` gemäß unserer [Sicherheitsrichtlinie](SECURITY.md).
+Wir streben nach einer ersten Rückmeldung auf verifizierte Sicherheitsmeldungen innerhalb von **48 Stunden** sowie einer vollständigen Ersteinschätzung (Triage) innerhalb von **5 Werktagen** über `kontakt@lukas-geiger-ai.de` gemäß unserer [Sicherheitsrichtlinie](SECURITY.md).

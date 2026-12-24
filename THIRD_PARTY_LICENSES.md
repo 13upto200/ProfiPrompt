@@ -82,7 +82,7 @@ Every release and component of **ProfiPrompt** adheres to 10 strict operational 
 | **INV-COPY-07** | Local Clipboard Safety | System Integration | **PASS** — Clipboard copying features (Title, Prompt, Result, Full Document) operate directly through native OS memory with sanitization and zero external logging. |
 | **INV-PRINT-08** | Deterministic Multi-Format Rendering | Export Quality | **PASS** — High-fidelity document generation for TXT and PDF formats through Qt's vector print engine with robust parent directory creation. |
 | **INV-PWA-09** | Read-Only Companion Isolation | Sandboxing | **PASS** — The Web/PWA companion is strictly read-only, ensuring browser sessions cannot accidentally alter or corrupt the master desktop database. |
-| **INV-SLA-10** | 48h Response / 5d Triage Security SLA | Governance | **PASS** — Committed security incident response policy via `security@file-bricks.org` and `support@lukasgeiger.com` with 48h initial response SLA. |
+| **INV-SLA-10** | 48h Response / 5d Triage Security SLA | Governance | **PASS** — Published security incident response policy via `kontakt@lukas-geiger-ai.de` with 48h initial response SLA. |
 
 ---
 

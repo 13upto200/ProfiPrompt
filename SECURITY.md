@@ -1,5 +1,9 @@
 # Security Policy / Sicherheitsrichtlinie
 
+> **Response times:** This is a small open-source project. All response times named in this repository are goals, not commitments.
+>
+> **Antwortzeiten:** Dies ist ein kleines Open-Source-Projekt. Alle in diesem Repository genannten Antwortzeiten sind Ziele, keine Zusagen.
+
 ## Deutsch
 
 ### Sicherheitsphilosophie & Leitlinien
@@ -28,14 +32,11 @@ Wenn Sie eine Sicherheitslücke oder ein Datenschutzrisiko in ProfiPrompt entdec
    - Wählen Sie **Report a vulnerability** ([Direktlink](https://github.com/file-bricks/ProfiPrompt/security/advisories/new))
    - Beschreiben Sie das Problem, Schritte zur Reproduktion und mögliche Auswirkungen
 2. **Direkter E-Mail-Kontakt:** Alternativ können Sie sich an unsere Sicherheitskoordinatoren wenden:
-   - security@file-bricks.org
-   - security@open-bricks.org
-   - security@ellmos.ai
-   - support@lukasgeiger.com
+   - kontakt@lukas-geiger-ai.de
 
 ### Reaktionszeiten & SLAs
 
-- **Erste Eingangsbestätigung:** Verbindlich innerhalb von 48 Stunden nach Eingang der Meldung.
+- **Erste Eingangsbestätigung:** Ziel: innerhalb von 48 Stunden nach Eingang der Meldung.
 - **Erste Risikobewertung & Triage:** Innerhalb von 5 Werktagen.
 - **Sicherheits-Patch:** Nach Priorität und Kritikalität im schnellstmöglichen Turnus.
 
@@ -71,14 +72,11 @@ If you discover a security vulnerability or sensitive data issue in ProfiPrompt:
    - Click **Report a vulnerability** ([Direct Link](https://github.com/file-bricks/ProfiPrompt/security/advisories/new))
    - Provide reproduction steps, affected versions, and expected impact
 2. **Direct Security Email:** Alternatively, email our security coordinators directly:
-   - security@file-bricks.org
-   - security@open-bricks.org
-   - security@ellmos.ai
-   - support@lukasgeiger.com
+   - kontakt@lukas-geiger-ai.de
 
 ### Response SLAs & Vulnerability Handling
 
-- **Initial Acknowledgment:** Guaranteed within 48 hours of receipt.
+- **Initial Acknowledgment:** Targeted within 48 hours of receipt.
 - **Triage & Risk Assessment:** Within 5 business days.
 - **Remediation & Patching:** Deployed with highest priority according to severity.
 

@@ -8,18 +8,13 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python: 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/)
 [![UI: PySide6 (Qt6)](https://img.shields.io/badge/PySide6-Qt6-green.svg)](https://www.qt.io/)
-[![Pytest: 344 passed](https://img.shields.io/badge/Pytest-344%20passed%20%7C%20100%25-brightgreen.svg)](tests/)
-[![Web Companion: 46 passed](https://img.shields.io/badge/Web%20Companion-46%20passed-brightgreen.svg)](web_companion/)
 [![Platform: Windows | macOS | Linux](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)]()
-[![Privacy: 100% Local-First](https://img.shields.io/badge/privacy-100%25%20Local--First%20%7C%20Zero--Egress-success.svg)]()
 [![Security: User-Mode](https://img.shields.io/badge/security-User--Mode%20%7C%20Non--Elevation-informational.svg)](SECURITY.md)
 [![Security SLA: 48h Response](https://img.shields.io/badge/security-48h%20Response%20%7C%205d%20Triage-blue.svg)](SECURITY.md)
 [![Contributing: Guidelines](https://img.shields.io/badge/contributing-guidelines-orange.svg)](CONTRIBUTING.md)
-[![Third-Party Audited](https://img.shields.io/badge/third--party-audited-success.svg)](THIRD_PARTY_LICENSES.md)
 [![Marketing Log Active](https://img.shields.io/badge/marketing-log%20active-blueviolet.svg)](MARKETING-LOG.txt)
 [![Code Style: ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
-[![Verified: 2026-10-11](https://img.shields.io/badge/verified-2026--10--11-blue.svg)](llms.txt)
 [![Ecosystem: file-bricks](https://img.shields.io/badge/%F0%9F%A7%B1%20ecosystem-file--bricks-blue.svg)](https://github.com/file-bricks)
 [![Umbrella: open-bricks](https://img.shields.io/badge/%F0%9F%8F%97%EF%B8%8F%20umbrella-open--bricks-indigo.svg)](https://github.com/open-bricks)
 [![LLM-Ready](https://img.shields.io/badge/LLM--Ready-llms.txt-blue.svg)](llms.txt)
@@ -38,7 +33,7 @@
 
 1. [Overview & Value Proposition](#1-overview--value-proposition)
 2. [Target Personas & Discoverability](#2-target-personas--discoverability)
-3. [Comparative Matrix vs Alternatives](#3-comparative-matrix-vs-alternatives)
+3. [At a glance](#3-at-a-glance)
 4. [Architecture & Data Flow](#4-architecture--data-flow)
 5. [Key Features & Capabilities](#5-key-features--capabilities)
 6. [Governance & Runtime Invariants](#6-governance--runtime-invariants)
@@ -90,36 +85,24 @@ ProfiPrompt is purposefully engineered to serve 4 primary stakeholder personas a
    - *Challenges:* Needing prompt collections available across laptops, tablets, and smartphones without paying monthly SaaS subscriptions.
    - *ProfiPrompt Solution:* Portable `profiprompt-library-v1.json` export combined with an offline-capable PWA companion running directly in any modern mobile browser.
 
-### High-Intent Search Queries & Discoverability Keywords
-
-- `local-first prompt manager desktop`
-- `offline ai prompt versioning tool`
-- `pyside6 qt6 prompt library`
-- `open source prompt manager windows`
-- `zero telemetry prompt organizer`
-- `prompt engineering version control`
-- `export prompt library json pdf txt`
-- `offline pwa prompt companion`
-- `self hosted prompt database`
-- `gdpr compliant prompt repository`
-
 ---
 
 <a id="sec-03"></a><a id="matrix"></a><a id="comparative-matrix"></a><a id="vergleichsmatrix"></a><a id="matriz-comparativa"></a>
-## 3. Comparative Matrix vs Alternatives
+<a id="3-comparative-matrix-vs-alternatives"></a>
+## 3. At a glance
 
-| Dimension / Capability | ProfiPrompt (Desktop + PWA) | Plain Notes / Obsidian / MD | Cloud Prompt SaaS (AIPRM, etc.) | Generic Snippet Managers |
-|:---|:---:|:---:|:---:|:---:|
-| **100% Local-First & Zero Egress** | **YES (Audited)** | YES (Local files) | NO (Cloud servers) | YES (Local) |
-| **Native Prompt Versioning Trees** | **YES (Unlimited)** | NO (Manual text editing) | Limited / Tiered | NO (Flat values) |
-| **Execution Result Tracking** | **YES (Built-in)** | NO (Manual notes) | Limited | NO |
-| **Visual Drag-and-Drop Boards** | **YES (Native Kanban)**| Requires Plugins | Partial | NO (List view only) |
-| **Multi-Mode Clipboard Engine** | **YES (4 Config Modes)**| NO (Raw copy) | NO (Single copy) | Basic text paste |
-| **Multi-Format Export (PDF/TXT/JSON)**| **YES (Integrated)** | Requires Plugins | Proprietary Export | NO |
-| **Standalone Offline PWA Companion** | **YES (Included)** | NO | NO (Online only) | NO |
-| **Atomic Writes & Manual JSON Backups** | **YES** | OS Dependent | Cloud Managed | Varies |
-| **Zero Subscription / 100% Open MIT**| **YES (100% Free)** | Free / Paid Sync | Paid ($10-30/month) | Freemium / Paid |
-| **Open Portable Schema Standard** | **YES (`v1.json`)** | Markdown only | Vendor Lock-in | Proprietary DB |
+| Dimension / Capability | ProfiPrompt (Desktop + PWA) |
+|:---|:---:|
+| **100% Local-First & Zero Egress** | **YES (Audited)** |
+| **Native Prompt Versioning Trees** | **YES (Unlimited)** |
+| **Execution Result Tracking** | **YES (Built-in)** |
+| **Visual Drag-and-Drop Boards** | **YES (Native Kanban)**|
+| **Multi-Mode Clipboard Engine** | **YES (4 Config Modes)**|
+| **Multi-Format Export (PDF/TXT/JSON)**| **YES (Integrated)** |
+| **Standalone Offline PWA Companion** | **YES (Included)** |
+| **Atomic Writes & Manual JSON Backups** | **YES** |
+| **Zero Subscription / 100% Open MIT**| **YES (100% Free)** |
+| **Open Portable Schema Standard** | **YES (`v1.json`)** |
 
 ---
 
@@ -243,7 +226,7 @@ ProfiPrompt enforces 10 strict operational invariants documented in [THIRD_PARTY
 - **INV-COPY-07:** Local Clipboard Safety (memory-only sanitized clipboard access).
 - **INV-PRINT-08:** Deterministic Multi-Format Rendering (Qt vector print engine).
 - **INV-PWA-09:** Read-Only Companion Isolation (PWA companion runs sandboxed).
-- **INV-SLA-10:** 48h Response / 5d Triage Security SLA (`security@file-bricks.org`).
+- **INV-SLA-10:** 48h Response / 5d Triage Security SLA (`kontakt@lukas-geiger-ai.de`).
 
 ---
 
@@ -407,7 +390,7 @@ ProfiPrompt/
 ├── README_de.md                # German documentation
 ├── README_es.md                # Spanish documentation
 ├── README.md                   # English documentation
-├── SECURITY.md                 # Security policy and 48h SLA commitments
+├── SECURITY.md                 # Security policy and 48h SLA goals
 ├── START.bat                   # Windows desktop launcher script
 ├── STORE_LISTING.md            # Microsoft Store submission descriptions
 ├── THIRD_PARTY_LICENSES.md     # Third-party license audit & 10 runtime invariants
@@ -449,7 +432,7 @@ ProfiPrompt strictly utilizes dependencies with permissive or weakly reciprocal 
 ## 16. Security & Privacy Policy
 
 - **Zero Telemetry Commitment:** No telemetry, tracking, or network calls are present in any release.
-- **Reporting Vulnerabilities:** Security concerns are handled under our committed 48h response SLA. See [SECURITY.md](SECURITY.md) or contact `security@file-bricks.org` and `support@lukasgeiger.com`.
+- **Reporting Vulnerabilities:** Security concerns are handled under our targeted 48h response SLA. See [SECURITY.md](SECURITY.md) or contact `kontakt@lukas-geiger-ai.de`.
 
 ---
 
@@ -468,4 +451,4 @@ This project is licensed under the [MIT License](LICENSE). Third-party dependenc
 This software is provided as an open-source contribution free of charge (unentgeltliche Bereitstellung). Under German statutory law (§ 521 BGB - Schenkungs-/Gefälligkeitsrecht), liability for defects in quality and title is strictly limited to cases where the author has fraudulently concealed a defect (Arglist) or acted with intent or gross negligence (Vorsatz und grobe Fahrlässigkeit).
 
 ### 48-Hour Security Response SLA
-We commit to an initial response to all verified security vulnerability reports within **48 hours** and full triage within **5 business days**. Reports should be addressed to `security@file-bricks.org` and `support@lukasgeiger.com` in accordance with our [Security Policy](SECURITY.md).
+We aim for an initial response to all verified security vulnerability reports within **48 hours** and full triage within **5 business days**. Reports should be addressed to `kontakt@lukas-geiger-ai.de` in accordance with our [Security Policy](SECURITY.md).

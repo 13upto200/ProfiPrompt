@@ -8,18 +8,13 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python: 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/)
 [![UI: PySide6 (Qt6)](https://img.shields.io/badge/PySide6-Qt6-green.svg)](https://www.qt.io/)
-[![Pytest: 344 passed](https://img.shields.io/badge/Pytest-344%20passed%20%7C%20100%25-brightgreen.svg)](tests/)
-[![Web Companion: 46 passed](https://img.shields.io/badge/Web%20Companion-46%20passed-brightgreen.svg)](web_companion/)
 [![Platform: Windows | macOS | Linux](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)]()
-[![Privacy: 100% Local-First](https://img.shields.io/badge/privacy-100%25%20Local--First%20%7C%20Zero--Egress-success.svg)]()
 [![Security: User-Mode](https://img.shields.io/badge/security-User--Mode%20%7C%20Non--Elevation-informational.svg)](SECURITY.md)
 [![Security SLA: 48h Response](https://img.shields.io/badge/security-48h%20Response%20%7C%205d%20Triage-blue.svg)](SECURITY.md)
 [![Contributing: Guidelines](https://img.shields.io/badge/contributing-guidelines-orange.svg)](CONTRIBUTING.md)
-[![Third-Party Audited](https://img.shields.io/badge/third--party-audited-success.svg)](THIRD_PARTY_LICENSES.md)
 [![Marketing Log Active](https://img.shields.io/badge/marketing-log%20active-blueviolet.svg)](MARKETING-LOG.txt)
 [![Code Style: ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
-[![Verified: 2026-10-11](https://img.shields.io/badge/verified-2026--10--11-blue.svg)](llms.txt)
 [![Ecosystem: file-bricks](https://img.shields.io/badge/%F0%9F%A7%B1%20ecosystem-file--bricks-blue.svg)](https://github.com/file-bricks)
 [![Umbrella: open-bricks](https://img.shields.io/badge/%F0%9F%8F%97%EF%B8%8F%20umbrella-open--bricks-indigo.svg)](https://github.com/open-bricks)
 [![LLM-Ready](https://img.shields.io/badge/LLM--Ready-llms.txt-blue.svg)](llms.txt)
@@ -38,7 +33,7 @@
 
 1. [概要と提供価値](#1-概要と提供価値)
 2. [対象ユーザーと利用シーン](#2-対象ユーザーと利用シーン)
-3. [代替ツール比較マトリクス](#3-代替ツール比較マトリクス)
+3. [特徴の一覧](#3-代替ツール比較マトリクス)
 4. [アーキテクチャとデータフロー](#4-アーキテクチャとデータフロー)
 5. [主要機能と特徴](#5-主要機能と特徴)
 6. [ガバナンスと実行時不変条件](#6-ガバナンスと実行時不変条件)
@@ -78,16 +73,16 @@ AIを活用した開発やコンテンツ制作において、プロンプトは
 
 ## 3. 代替ツール比較マトリクス
 
-### 比較マトリクス (Comparative Matrix)
+### 特徴の一覧
 
-| 比較項目 | ProfiPrompt | クラウド型ツール | 一般的なメモアプリ |
-|---|---|---|---|
-| **データ所有権** | 100% Local-First（完全ローカル） | 外部クラウドアカウント | クラウド同期または一部ローカル |
-| **通信要件** | 完全オフライン（Zero-Egress） | 常時オンライン接続必須 | 同期時に通信発生 |
-| **バージョン管理** | 詳細な差分比較と履歴保持 | 簡易履歴（有料の場合あり） | 単純な上書きまたはなし |
-| **視覚的ボード** | プロンプト専用カンバンタイル | リストまたは簡易分類 | 汎用カード |
-| **エクスポート** | JSON, PDF, TXT, PWA連携 | 制限ありまたは独自形式 | プレーンテキストのみ |
-| **ライセンス** | MIT ライセンス (PEP 639) | プロプライエタリ | 商業利用制限あり |
+| 比較項目 | ProfiPrompt |
+|---|---|
+| **データ所有権** | 100% Local-First（完全ローカル） |
+| **通信要件** | 完全オフライン（Zero-Egress） |
+| **バージョン管理** | 詳細な差分比較と履歴保持 |
+| **視覚的ボード** | プロンプト専用カンバンタイル |
+| **エクスポート** | JSON, PDF, TXT, PWA連携 |
+| **ライセンス** | MIT ライセンス (PEP 639) |
 
 ---
 
@@ -158,7 +153,7 @@ ProfiPrompt は [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) に記録さ�
 - **INV-COPY-07:** ローカルクリップボードの安全性（メモリ内でのサニタイズされたクリップボードアクセス）。
 - **INV-PRINT-08:** 決定論的マルチフォーマットレンダリング（Qt ベクター印刷エンジン）。
 - **INV-PWA-09:** 読み取り専用コンパニオンの隔離（PWA コンパニオンはサンドボックスで動作）。
-- **INV-SLA-10:** 48時間以内の初期応答 / 5営業日以内のトリアージ セキュリティ SLA（`security@file-bricks.org`）。
+- **INV-SLA-10:** 48時間以内の初期応答 / 5営業日以内のトリアージ セキュリティ SLA（`kontakt@lukas-geiger-ai.de`）。
 
 ---
 

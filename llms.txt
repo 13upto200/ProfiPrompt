@@ -60,7 +60,7 @@ offline pwa prompt companion
 - No telemetry, cloud sync, analytics, or external API access is part of the app.
 - Governed by 10 strict runtime invariants (INV-LOCAL-01 through INV-SLA-10) with Level 1 SBOM Invariant Cross-Reference Matrix detailed in `THIRD_PARTY_LICENSES.md` and ASCII 4-View Architectural Topology in `README.md`.
 - Certified for unprivileged user execution (`RunAsInvoker`) without administrative elevation.
-- Liability governed by German law and limited to intent and gross negligence (§ 521 BGB Gefälligkeitsrecht) with a committed 48h Security Response SLA.
+- Liability governed by German law and limited to intent and gross negligence (§ 521 BGB Gefälligkeitsrecht) with a targeted 48h Security Response SLA.
 
 ## Validation
 

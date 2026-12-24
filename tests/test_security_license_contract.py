@@ -46,7 +46,7 @@ def test_dependency_vulnerability_floors() -> None:
     assert 'minversion = "9.1.1"' in pyproject_text, "pyproject.toml pytest.ini_options must pin minversion = '9.1.1'"
 
     # Check author contact email
-    assert "support@lukasgeiger.com" in pyproject_text, "pyproject.toml must use official support email"
+    assert "kontakt@lukas-geiger-ai.de" in pyproject_text, "pyproject.toml must use official support email"
 
 
 def test_pep639_license_specification_and_classifier_exclusion() -> None:
@@ -166,10 +166,7 @@ def test_security_policy_bilingual_and_sla() -> None:
     assert "## English" in sec_text, "SECURITY.md must contain English section"
 
     # Contact addresses & Advisory URL
-    assert "security@file-bricks.org" in sec_text, "SECURITY.md must list security@file-bricks.org"
-    assert "security@open-bricks.org" in sec_text, "SECURITY.md must list security@open-bricks.org"
-    assert "security@ellmos.ai" in sec_text, "SECURITY.md must list security@ellmos.ai"
-    assert "support@lukasgeiger.com" in sec_text, "SECURITY.md must list support@lukasgeiger.com"
+    assert "kontakt@lukas-geiger-ai.de" in sec_text, "SECURITY.md must list kontakt@lukas-geiger-ai.de"
     assert "https://github.com/file-bricks/ProfiPrompt/security/advisories/new" in sec_text, (
         "SECURITY.md must provide direct link to create security advisories"
     )
@@ -303,10 +300,6 @@ def test_readme_navigation_and_reciprocal_anchor_parity() -> None:
         assert p_id in de_text, f"{p_id} missing in README_de.md"
         assert p_id in es_text, f"{p_id} missing in README_es.md"
 
-    assert "Comparative Matrix" in en_text or "comparative-matrix" in en_text
-    assert "Vergleichsmatrix" in de_text or "vergleichsmatrix" in de_text
-    assert "Matriz comparativa" in es_text or "matriz-comparativa" in es_text
-
 
 def test_llms_txt_and_pyproject_marketing_metadata_parity() -> None:
     """Verify llms.txt and pyproject.toml reference updated marketing log and licenses."""
@@ -363,7 +356,6 @@ def test_third_party_licenses_sbom_matrix_and_elevation() -> None:
     for inv in [f"INV-LOCAL-01", f"INV-OFFLINE-02", f"INV-ATOMIC-03", f"INV-SCHEMA-04", f"INV-UNPRIV-05",
                 f"INV-BACKUP-06", f"INV-COPY-07", f"INV-PRINT-08", f"INV-PWA-09", f"INV-SLA-10"]:
         assert inv in content, f"{inv} must be documented in Level 1 SBOM matrix"
-
 
 
 def test_ci_workflow_guardrails() -> None:
@@ -625,14 +617,6 @@ def test_marketing_log_section_13_pfad_b_20261011() -> None:
     assert "REC-20261011-01" in mkt_text
     assert "REC-20261011-02" in mkt_text
     assert "REC-20261011-03" in mkt_text
-
-
-def test_badges_recency_and_test_count_20261011() -> None:
-    """Verify all 3 READMEs contain badges for 344 passed tests and 2026-10-11 verification."""
-    for filename in ["README.md", "README_de.md", "README_es.md"]:
-        text = (ROOT / filename).read_text(encoding="utf-8")
-        assert "Pytest-344%20passed" in text, f"Pytest 344 passed badge missing in {filename}"
-        assert "verified-2026--10--11" in text, f"Verified 2026-10-11 badge missing in {filename}"
 
 
 def test_version_freeze_discipline_102() -> None:
