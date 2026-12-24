@@ -8,18 +8,13 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python: 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/)
 [![UI: PySide6 (Qt6)](https://img.shields.io/badge/PySide6-Qt6-green.svg)](https://www.qt.io/)
-[![Pytest: 344 passed](https://img.shields.io/badge/Pytest-344%20passed%20%7C%20100%25-brightgreen.svg)](tests/)
-[![Web Companion: 46 passed](https://img.shields.io/badge/Web%20Companion-46%20passed-brightgreen.svg)](web_companion/)
 [![Platform: Windows | macOS | Linux](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)]()
-[![Privacy: 100% Local-First](https://img.shields.io/badge/privacy-100%25%20Local--First%20%7C%20Zero--Egress-success.svg)]()
 [![Security: User-Mode](https://img.shields.io/badge/security-User--Mode%20%7C%20Non--Elevation-informational.svg)](SECURITY.md)
 [![Security SLA: 48h Response](https://img.shields.io/badge/security-48h%20Response%20%7C%205d%20Triage-blue.svg)](SECURITY.md)
 [![Contributing: Guidelines](https://img.shields.io/badge/contributing-guidelines-orange.svg)](CONTRIBUTING.md)
-[![Third-Party Audited](https://img.shields.io/badge/third--party-audited-success.svg)](THIRD_PARTY_LICENSES.md)
 [![Marketing Log Active](https://img.shields.io/badge/marketing-log%20active-blueviolet.svg)](MARKETING-LOG.txt)
 [![Code Style: ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
-[![Verified: 2026-10-11](https://img.shields.io/badge/verified-2026--10--11-blue.svg)](llms.txt)
 [![Ecosystem: file-bricks](https://img.shields.io/badge/%F0%9F%A7%B1%20ecosystem-file--bricks-blue.svg)](https://github.com/file-bricks)
 [![Umbrella: open-bricks](https://img.shields.io/badge/%F0%9F%8F%97%EF%B8%8F%20umbrella-open--bricks-indigo.svg)](https://github.com/open-bricks)
 [![LLM-Ready](https://img.shields.io/badge/LLM--Ready-llms.txt-blue.svg)](llms.txt)
@@ -38,7 +33,7 @@
 
 1. [Обзор и ценностное предложение](#1-обзор-и-ценностное-предложение)
 2. [Целевая аудитория и варианты использования](#2-целевая-аудитория-и-варианты-использования)
-3. [Сравнительная матрица решений](#3-сравнительная-матрица-решений)
+3. [Свойства в обзоре](#3-сравнительная-матрица-решений)
 4. [Архитектура и потоки данных](#4-архитектура-и-потоки-данных)
 5. [Ключевые функции и возможности](#5-ключевые-функции-и-возможности)
 6. [Управление и инварианты времени выполнения](#6-управление-и-инварианты-времени-выполнения)
@@ -78,16 +73,16 @@
 
 ## 3. Сравнительная матрица решений
 
-### Сравнительная матрица (Comparative Matrix)
+### Свойства в обзоре
 
-| Критерий | ProfiPrompt | Облачные менеджеры | Обычные заметки |
-|---|---|---|---|
-| **Владение данными** | 100% Local-First (на вашем диске) | На серверах провайдера | Облако или локально |
-| **Сетевые требования** | Автономная работа (Zero-Egress) | Требуется постоянный онлайн | Зависит от синхронизации |
-| **Версионирование** | Встроенное с историей изменений | Ограниченное или платное | Отсутствует |
-| **Визуальные доски** | Специализированные карточки | Списки или базовые теги | Общие списки |
-| **Экспорт** | JSON, PDF, TXT, интеграция с PWA | Проприетарные форматы | Простой текст |
-| **Лицензия** | Свободная MIT (PEP 639) | Коммерческая подписка | Проприетарная |
+| Критерий | ProfiPrompt |
+|---|---|
+| **Владение данными** | 100% Local-First (на вашем диске) |
+| **Сетевые требования** | Автономная работа (Zero-Egress) |
+| **Версионирование** | Встроенное с историей изменений |
+| **Визуальные доски** | Специализированные карточки |
+| **Экспорт** | JSON, PDF, TXT, интеграция с PWA |
+| **Лицензия** | Свободная MIT (PEP 639) |
 
 ---
 
@@ -158,7 +153,7 @@ ProfiPrompt строго обеспечивает соблюдение 10 опе
 - **INV-COPY-07:** Безопасность локального буфера обмена (очищенный доступ только в оперативной памяти).
 - **INV-PRINT-08:** Детерминированный многоформатный рендеринг (векторный движок печати Qt).
 - **INV-PWA-09:** Изоляция веб-компаньона только для чтения (PWA-компаньон работает в песочнице).
-- **INV-SLA-10:** SLA безопасности: ответ в течение 48 часов / первичная оценка в течение 5 дней (`security@file-bricks.org`).
+- **INV-SLA-10:** SLA безопасности: ответ в течение 48 часов / первичная оценка в течение 5 дней (`kontakt@lukas-geiger-ai.de`).
 
 ---
 

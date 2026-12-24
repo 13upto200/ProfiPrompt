@@ -7,7 +7,7 @@ name = "profiprompt"
 version = "1.0.2"
 description = "Local-first PySide6 desktop application for AI prompt management, prompt versioning, board organization, and PWA companion export."
 readme = "README.md"
-authors = [{ name = "Lukas Geiger", email = "support@lukasgeiger.com" }]
+authors = [{ name = "Lukas Geiger", email = "kontakt@lukas-geiger-ai.de" }]
 license = "MIT"
 license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_LICENSES.md", "THIRD_PARTY_LICENSES.txt", "CONTRIBUTING.md"]
 keywords = [
